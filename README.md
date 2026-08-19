@@ -1,6 +1,15 @@
 # Zen Cart - back in stock notifications
-back in stock notifications zc157d PHP 8.0 Version: 3.2.2
+back in stock notifications zc2.2.2 PHP 8.2 to 8.5 Version: 3.5
+
+Enhancements
+A link is displayed after the "sold out" or "out of stock" banner in the main product listing.
+
+
+For the customers account to display unsubscribe options the admin setting Configuration | Customer Details |Customer Product Notifications Status MUST be set to 1
+
+
 # Zen Cart - Back in Stock Notifications
+Torvista's notes"
 If a product is out of stock, customers can subscribe/request to receive a notification when that product becomes available again.
 
 This is based the original CEON version, not the ajax version. Neither are supported anymore, but the functionality is well worthwhile and I use it, so am encouraging use and development here.
@@ -17,6 +26,19 @@ Removal of some unnecessary files.
 Multiple minor code-tightening not affecting functionality.
 
 ## Changelog
+2026-08-20: BMH
+updated for zc 2.2.2
+all language file in lang format
+
+2022-08-25: BMH
+updated version number to 3.2.2
+reincluded /modules/ceon_form_bis 
+included products_model in admin displays with link to product
+included product_model in emails
+removed redundant fields in email that were never referenced
+declared arrays and variables to comply with PHP8.0
+corrected full date displayed to be "Y:m:d H:i:s"
+
 16/02/22:
 Bugfix for duplicated subscription links when no login required.
 Removed: /modules/ceon_form_bis as functionality duplicated in observer class
@@ -28,12 +50,3 @@ Modified: language defines
 Removed: modified core file functions_general
 Removed: empty language folders
 Shopfront: miscellaneous IDE recommandations, strict comparisons, short-array syntax
-
-2022-08-25: BMH
-updated version number to 3.2.2
-reincluded /modules/ceon_form_bis 
-included products_model in admin displays with link to product
-included product_model in emails
-removed redundant fields in email that were never referenced
-declared arrays and variables to comply with PHP8.0
-corrected full date displayed to be "Y:m:d H:i:s"
